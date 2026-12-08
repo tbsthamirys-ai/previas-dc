@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es-ES"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Issifiss Fisioterapia Avanzada | Fisioterapeuta en Fuenlabrada</title>
+<meta name="description" content="Fisioterapia en Fuenlabrada. Pide tu cita por WhatsApp.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>:root{--acc:#1fa39a;--n1:#123a3d}
+:root{--night:var(--n1);--night2:color-mix(in srgb,var(--n1) 82%,var(--acc));--wine:color-mix(in srgb,var(--acc) 55%,#000);--red:var(--acc);--gold:color-mix(in srgb,var(--acc) 38%,#fff);--green:#22c55e;--greenD:#16a34a;--ink:#0f1c24;--mute:#5b6b75;--line:#e6ecef;--mint:color-mix(in srgb,var(--acc) 7%,#fff)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--n1) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:15px}
+.brand i{width:30px;height:30px;border-radius:8px;background:var(--red);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:15px}
+.nav{display:flex;gap:26px;color:#c9d6dc;font-size:14px;font-weight:500}
+.nav a:hover{color:#fff}
+.top .cta-s{background:var(--green);color:#06210f;font-weight:700;font-size:14px;padding:9px 16px;border-radius:999px}
+.burger{display:none;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.08);border:0;color:#fff;font-size:18px;cursor:pointer}
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(900px 500px at 0% 0%,color-mix(in srgb,var(--acc) 60%,transparent),transparent 60%),radial-gradient(800px 600px at 100% 100%,color-mix(in srgb,var(--acc) 30%,transparent),transparent 60%),var(--night)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-top:64px;padding-bottom:72px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink);border-radius:999px;padding:6px 14px 6px 8px;font-size:13px;font-weight:600}
+.chip .g{width:20px;height:20px;border-radius:50%;background:conic-gradient(#ea4335 0 25%,#fbbc05 0 50%,#34a853 0 75%,#4285f4 0);display:grid;place-items:center}
+.chip .g::after{content:"";width:10px;height:10px;background:#fff;border-radius:50%}
+.stars{color:#f5b301;letter-spacing:1px}
+h1{font-size:clamp(38px,5.6vw,64px);line-height:1.04;letter-spacing:-.025em;font-weight:800;margin:22px 0 18px}
+h1 em{font-style:normal;color:var(--gold);display:block}
+.lead{color:#cfdbe1;font-size:17px;max-width:520px}
+.btns{display:flex;flex-direction:column;gap:12px;margin-top:28px;max-width:420px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:700;border-radius:14px;padding:16px 22px;font-size:16px;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-wa{background:var(--green);color:#06210f;box-shadow:0 10px 30px -10px rgba(34,197,94,.7)}
+.btn-wa:hover{background:#2bd968}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.14)}
+.checks{list-style:none;margin-top:22px;display:grid;gap:8px;color:#cfdbe1;font-size:14px}
+.checks li{display:flex;gap:10px;align-items:center}
+.checks li::before{content:"✓";width:20px;height:20px;border-radius:50%;border:1.5px solid var(--green);color:var(--green);display:grid;place-items:center;font-size:11px;font-weight:800}
+.photo{position:relative;border-radius:28px;padding:10px;background:linear-gradient(135deg,var(--red),var(--gold) 55%,#2a7a72)}
+.photo .in{border-radius:20px;overflow:hidden;background:#f5f3ef;aspect-ratio:4/4.4}
+.photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.18);object-position:50% 40%}
+.float{position:absolute;left:-18px;background:#fff;color:var(--ink);border-radius:16px;padding:12px 16px;display:flex;gap:12px;align-items:center;box-shadow:0 18px 40px -12px rgba(0,0,0,.45)}
+.float b{display:block;font-size:14px}
+.float small{color:var(--mute);font-size:12px}
+.float .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-size:18px}
+.f1{top:34px}.f1 .ic{background:color-mix(in srgb,var(--acc) 14%,#fff)}
+.f2{bottom:30px;left:auto;right:-14px}.f2 .ic{background:color-mix(in srgb,var(--acc) 14%,#fff)}
+.ticker{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;font-weight:700;font-size:15px}
+.ticker div{display:inline-block;padding:14px 0;animation:roll 28s linear infinite}
+.ticker span{margin:0 22px}.ticker span.d{opacity:.6}
+@keyframes roll{to{transform:translateX(-50%)}}
+section{padding:84px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--red);font-weight:700;font-size:13px}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red)}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.1;letter-spacing:-.02em;margin:10px 0 12px;font-weight:800}
+.sub{color:var(--mute);max-width:600px}
+.urg{background:var(--mint)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:color-mix(in srgb,var(--acc) 40%,#fff);transform:translateY(-2px)}
+.card .ic{width:44px;height:44px;border-radius:12px;background:color-mix(in srgb,var(--acc) 14%,#fff);display:grid;place-items:center;font-size:22px}
+.card h3{font-size:18px;letter-spacing:-.01em}
+.card p{color:var(--mute);font-size:14.5px;flex:1}
+.card a{color:var(--red);font-weight:700;font-size:14px}
+.card a:hover{text-decoration:underline}
+.card.feat{grid-column:span 3;flex-direction:row;align-items:center;gap:28px;padding:30px;background:linear-gradient(110deg,var(--wine),color-mix(in srgb,var(--acc) 80%,#000) 60%,var(--night2));color:#fff;border:0}
+.card.feat h3{font-size:26px}
+.card.feat p{color:#ffffffcc;font-size:15.5px}
+.card.feat .btn{flex-shrink:0}
+.about .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+.about .pic{border-radius:24px;overflow:hidden;aspect-ratio:1/1.05;background:#f5f3ef;border:6px solid #fff;box-shadow:0 0 0 2px var(--gold),0 30px 60px -30px rgba(0,0,0,.35)}
+.about .pic img{width:100%;height:100%;object-fit:cover;transform:scale(1.18)}
+.about p{color:var(--mute);margin-top:12px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+.fact{border:1px solid var(--line);border-radius:16px;padding:16px}
+.fact b{display:block;font-size:24px;letter-spacing:-.02em}
+.fact small{color:var(--mute);font-size:13px}
+.how{background:var(--night);color:#fff}
+.how .sub{color:#a9bcc5}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px;counter-reset:s}
+.step{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:26px}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--gold);color:var(--night);font-weight:800;margin-bottom:14px}
+.step h3{font-size:18px;margin-bottom:6px}
+.step p{color:#a9bcc5;font-size:14.5px}
+.revhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.score{display:flex;align-items:center;gap:14px;border:1px solid var(--line);border-radius:18px;padding:14px 20px}
+.score b{font-size:36px;letter-spacing:-.03em}
+.areas{background:var(--mint)}
+.cities{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.city{background:#fff;border:1px solid var(--line);border-radius:999px;padding:12px 20px;font-weight:700;display:flex;align-items:center;gap:8px}
+.city::before{content:"📍"}
+.final{background:radial-gradient(700px 400px at 20% 0%,color-mix(in srgb,var(--acc) 50%,transparent),transparent 60%),var(--night);color:#fff;text-align:center}
+.final h2{max-width:720px;margin:10px auto 14px}
+.final .sub{color:#cfdbe1;margin:0 auto}
+.final .btn{display:inline-flex;margin-top:28px}
+footer{background:color-mix(in srgb,var(--n1) 70%,#000);color:#8ea2ab;font-size:13px;padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--green);display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(22,163,74,.8)}
+.fab svg{width:30px;height:30px;fill:#fff}
+@media (max-width:900px){
+.nav,.top .cta-s{display:none}.burger{display:block}
+.nav.open{display:flex;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--night)}
+.nav.open a{padding:16px 20px;border-top:1px solid rgba(255,255,255,.06)}
+.hero .wrap,.about .wrap{grid-template-columns:1fr;gap:36px}
+.hero .wrap{padding-top:36px}
+.photo{max-width:420px}
+.grid,.steps{grid-template-columns:1fr}
+.card.feat{grid-column:auto;flex-direction:column;align-items:flex-start}
+.facts{grid-template-columns:1fr 1fr 1fr}
+section{padding:64px 0}
+}
+@media (max-width:560px){.f1{left:-6px}.f2{right:-6px}.fact b{font-size:20px}}
+@media (prefers-reduced-motion:reduce){.ticker div{animation:none}*{transition:none!important}}
+.ph{width:100%;height:100%;display:grid;place-items:center;text-align:center;background:linear-gradient(160deg,color-mix(in srgb,var(--acc) 16%,#fff),color-mix(in srgb,var(--acc) 38%,#fff));color:color-mix(in srgb,var(--acc) 60%,#000);padding:24px}
+.ph svg{width:46%;max-width:180px;margin:0 auto 14px;display:block}.ph b{display:block;font-size:15px}.ph small{font-size:12.5px;opacity:.8}
+.photo .in{aspect-ratio:4/4.4}
+.feat .btn-wa{background:#22c55e;color:#06210f}#como .step{background:var(--mint);border:1px solid var(--line)}#como .step h3{color:var(--ink)}#como .step p{color:var(--mute)}</style></head><body>
+<header class="top"><div class="wrap"><a href="#inicio" class="brand"><i>I</i>Issifiss</a>
+<nav class="nav" id="nav"><a href="#servicios">Tratamientos</a><a href="#nosotros">Sobre mí</a><a href="#como">Primera sesión</a><a href="#opiniones">Opiniones</a><a href="#contacto">Contacto</a></nav>
+<a class="cta-s" href="https://wa.me/34655658757?text=%C2%A1Hola%21%20He%20visto%20vuestra%20web%20y%20quiero%20pedir%20cita%20de%20fisioterapia." target="_blank" rel="noopener">Pedir cita por WhatsApp</a><button class="burger" aria-label="Abrir menú" onclick="document.getElementById('nav').classList.toggle('open')">☰</button></div></header>
+<main id="inicio">
+<section class="hero" style="padding:0"><div class="wrap"><div>
+<span class="chip"><span class="g"></span><span class="stars">★★★★★</span> 5,0 · 31 opiniones en Google</span>
+<h1>Fisioterapia en Fuenlabrada para quitarte el dolor. <em>Pide tu cita.</em></h1>
+<p class="lead">Valoración personalizada y tratamiento manual. Reserva por WhatsApp en un minuto.</p>
+<div class="btns"><a class="btn btn-wa" href="https://wa.me/34655658757?text=%C2%A1Hola%21%20He%20visto%20vuestra%20web%20y%20quiero%20pedir%20cita%20de%20fisioterapia." target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="#06210f" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.2 1.3Z"/></svg>Pedir cita por WhatsApp</a><a class="btn btn-ghost" href="#servicios">Ver tratamientos →</a></div>
+<ul class="checks"><li>Valoración individual</li><li>Nota 5,0 en Google</li><li>Fuenlabrada y alrededores</li></ul></div>
+<div class="photo"><div class="in"><div class="ph"><div><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="16" r="8"/><path d="M16 56v-16c0-9 7-14 16-14s16 5 16 14v16"/></svg><b>Aquí va la foto del fisioterapeuta</b><small>La enviáis vosotros en la versión final</small></div></div></div>
+<div class="float f1"><span class="ic">⭐</span><div><b>Nota 5,0 en Google</b><small>31 opiniones</small></div></div>
+<div class="float f2"><span class="ic">📍</span><div><b>Fuenlabrada</b><small>cita previa</small></div></div></div></div></section>
+<div class="ticker" aria-hidden="true"><div><span>Dolor de espalda y cuello</span><span class="d">•</span><span>Lesiones deportivas</span><span class="d">•</span><span>Rehabilitación postoperatoria</span><span class="d">•</span><span>Terapia manual y masaje</span><span class="d">•</span><span>Punción seca y electroterapia</span><span class="d">•</span><span>Ejercicio terapéutico</span><span class="d">•</span><span>Dolor de espalda y cuello</span><span class="d">•</span><span>Lesiones deportivas</span><span class="d">•</span><span>Rehabilitación postoperatoria</span><span class="d">•</span><span>Terapia manual y masaje</span><span class="d">•</span><span>Punción seca y electroterapia</span><span class="d">•</span><span>Ejercicio terapéutico</span><span class="d">•</span></div></div>
+<section class="urg" id="servicios"><div class="wrap"><span class="eyebrow">Tratamientos</span><h2>Qué te duele y cómo lo tratamos.</h2>
+<p class="sub">Cuéntanos tu caso por WhatsApp y te orientamos antes de reservar.</p>
+<div class="grid"><div class="card feat"><div><h3>Dolor de espalda y cuello</h3><p>Valoramos tu caso, buscamos el origen del dolor y combinamos terapia manual y ejercicios para que mejores y lo mantengas.</p></div><a class="btn btn-wa" href="https://wa.me/34655658757?text=%C2%A1Hola%21%20He%20visto%20vuestra%20web%20y%20quiero%20pedir%20cita%20de%20fisioterapia." target="_blank" rel="noopener">Quiero pedir cita</a></div><div class="card"><span class="ic">🏃</span><h3>Lesiones deportivas</h3><p>Esguinces, sobrecargas y recuperación para volver a entrenar.</p><a href="https://wa.me/34655658757?text=%C2%A1Hola%21%20He%20visto%20vuestra%20web%20y%20quiero%20pedir%20cita%20de%20fisioterapia." target="_blank" rel="noopener">Preguntar por esto ↗</a></div><div class="card"><span class="ic">🩹</span><h3>Rehabilitación postoperatoria</h3><p>Recuperación tras operación, fractura o prótesis.</p><a href="https://wa.me/34655658757?text=%C2%A1Hola%21%20He%20visto%20vuestra%20web%20y%20quiero%20pedir%20cita%20de%20fisioterapia." target="_blank" rel="noopener">Preguntar por esto ↗</a></div><div class="card"><span class="ic">🙌</span><h3>Terapia manual y masaje</h3><p>Técnicas manuales para aliviar dolor y tensión.</p><a href="https://wa.me/34655658757?text=%C2%A1Hola%21%20He%20visto%20vuestra%20web%20y%20quiero%20pedir%20cita%20de%20fisioterapia." target="_blank" rel="noopener">Preguntar por esto ↗</a></div><div class="card"><span class="ic">⚡</span><h3>Punción seca y electroterapia</h3><p>Tratamiento de puntos gatillo y dolor muscular.</p><a href="https://wa.me/34655658757?text=%C2%A1Hola%21%20He%20visto%20vuestra%20web%20y%20quiero%20pedir%20cita%20de%20fisioterapia." target="_blank" rel="noopener">Preguntar por esto ↗</a></div><div class="card"><span class="ic">🧘</span><h3>Ejercicio terapéutico</h3><p>Pautas y ejercicios para mantener los resultados en casa.</p><a href="https://wa.me/34655658757?text=%C2%A1Hola%21%20He%20visto%20vuestra%20web%20y%20quiero%20pedir%20cita%20de%20fisioterapia." target="_blank" rel="noopener">Preguntar por esto ↗</a></div></div></div></section>
+<section class="about" id="nosotros"><div class="wrap"><div class="pic"><div class="ph"><div><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="16" r="8"/><path d="M16 56v-16c0-9 7-14 16-14s16 5 16 14v16"/></svg><b>Aquí va la foto del fisioterapeuta</b><small>La enviáis vosotros en la versión final</small></div></div></div><div><span class="eyebrow">Sobre mí</span><h2>Nombre del fisioterapeuta.</h2>
+<p>Aquí va una presentación breve del profesional: cómo trabaja, a qué pacientes atiende y por qué decidió dedicarse a la fisioterapia.</p><p>Esta sección se completa con su foto y su historia profesional para generar confianza desde el primer vistazo.</p>
+<div class="facts"><div class="fact"><b>Fuenlabrada</b><small>cita previa</small></div><div class="fact"><b>5,0★</b><small>nota en Google</small></div><div class="fact"><b>31</b><small>opiniones</small></div></div></div></div></section>
+<section class="how" id="trayectoria"><div class="wrap"><span class="eyebrow" style="color:var(--gold)">Trayectoria profesional</span><h2>Formación y experiencia.</h2><p class="sub">Estudios, especialidades y recorrido de Nombre del fisioterapeuta.</p>
+<div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))"><div class="step"><h3>Grado en Fisioterapia</h3><p>Universidad · año</p></div><div class="step"><h3>Máster o especialización</h3><p>Terapia manual, deporte, suelo pélvico…</p></div><div class="step"><h3>Experiencia profesional</h3><p>Clínicas, equipos deportivos, hospitales</p></div><div class="step"><h3>Hoy</h3><p>Al frente de Issifiss Fisioterapia Avanzada</p></div></div></div></section>
+<section class="how" id="como" style="background:#fff;color:var(--ink)"><div class="wrap"><span class="eyebrow">Tu primera sesión</span><h2 style="color:var(--ink)">Qué pasa cuando vienes a consulta.</h2><p class="sub" style="color:var(--mute)">Tres pasos, sin complicaciones.</p>
+<div class="steps"><div class="step"><h3>Escríbenos</h3><p>Cuéntanos por WhatsApp qué te molesta y elige día y hora.</p></div><div class="step"><h3>Valoración</h3><p>Revisamos tu caso y te explicamos qué tienes y cómo lo vamos a tratar.</p></div><div class="step"><h3>Tratamiento y pautas</h3><p>Empezamos la sesión y te damos ejercicios para casa.</p></div></div></div></section>
+<section id="opiniones"><div class="wrap"><div class="revhead"><div><span class="eyebrow">Opiniones</span><h2>Pacientes que nos recomiendan.</h2></div>
+<div class="score"><b>5,0</b><div><span class="stars">★★★★★</span><br><small style="color:var(--mute)">31 opiniones en Google</small></div></div></div>
+<p class="sub" style="margin-top:18px">Lee lo que dicen nuestros pacientes directamente en Google.</p><p style="margin-top:18px"><a class="btn btn-ghost" style="display:inline-flex;background:var(--night);color:#fff" href="https://www.google.com/maps" target="_blank" rel="noopener">Ver opiniones en Google ↗</a></p></div></section>
+<section class="areas" id="contacto"><div class="wrap"><span class="eyebrow">Dónde estamos</span><h2>Consulta en Fuenlabrada.</h2><p class="sub">Dirección, horario y teléfono de la clínica. Cita previa por WhatsApp.</p>
+<div class="photo" style="max-width:520px;margin-top:20px"><div class="in" style="aspect-ratio:16/9"><div class="ph"><div><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="16" r="8"/><path d="M16 56v-16c0-9 7-14 16-14s16 5 16 14v16"/></svg><b>Foto de la clínica o del equipo</b><small>La enviáis vosotros</small></div></div></div></div>
+<div class="cities" style="margin-top:20px"><span class="city">Fuenlabrada</span><span class="city">y alrededores</span></div></div></section>
+<section class="final"><div class="wrap"><span class="eyebrow" style="color:var(--gold)">¿Te duele algo?</span><h2>Pide tu cita en Issifiss Fisioterapia Avanzada.</h2><p class="sub">Reserva por WhatsApp, sin compromiso.</p>
+<a class="btn btn-wa" href="https://wa.me/34655658757?text=%C2%A1Hola%21%20He%20visto%20vuestra%20web%20y%20quiero%20pedir%20cita%20de%20fisioterapia." target="_blank" rel="noopener">Escribir por WhatsApp</a></div></section></main>
+<footer><div class="wrap"><span>© 2026 Issifiss Fisioterapia Avanzada</span><span>Muestra creada por DC Marketing. Textos, fotos y datos se ajustarán contigo.</span></div></footer>
+<a class="fab" href="https://wa.me/34655658757?text=%C2%A1Hola%21%20He%20visto%20vuestra%20web%20y%20quiero%20pedir%20cita%20de%20fisioterapia." target="_blank" rel="noopener" aria-label="Pedir cita por WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.8-1.1-4.6-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.7-.2 1.3Z"/></svg></a>
+</body></html>
